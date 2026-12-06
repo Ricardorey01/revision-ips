@@ -1,11 +1,12 @@
 {
-  "name": "Revisión de Infraestructura IPS",
-  "short_name": "Revisión IPS",
+  "name": "FARO · Infraestructura IPS Salud del Caribe",
+  "short_name": "FARO",
+  "description": "Lista de chequeo de infraestructura de la Coordinación de Mantenimiento",
   "start_url": "./index.html",
   "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#F2F5F4",
-  "theme_color": "#3F4192",
+  "orientation": "any",
+  "background_color": "#1B1A5C",
+  "theme_color": "#1B1A5C",
   "icons": [
     {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
     {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
